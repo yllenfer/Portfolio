@@ -3,373 +3,261 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yllen Fernandez :: Home Page</title>
-<meta name="description" content="Yllen Fernandez - software engineer in Madrid. Projects, downloads and writing.">
+<title>The Yllen Chronicles</title>
+<meta name="description" content="A program about computers, code and curiosity, hosted by Yllen Fernandez. Tune in to ten projects you can launch right in your browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=VT323&family=Pacifico&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23336699'/%3E%3Ctext x='8' y='12' font-family='Verdana' font-size='10' font-weight='bold' fill='white' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='2' width='14' height='11' rx='2' fill='%23f6e9d2' stroke='%23443355'/%3E%3Crect x='3' y='4' width='10' height='7' rx='1' fill='%232b1d3f'/%3E%3Crect x='5' y='6' width='2' height='3' fill='%23ff8fc7'/%3E%3C/svg%3E">
 </head>
-<body>
-<div id="page">
+<body id="top">
 
-  <div id="header">
-    <div id="logo">
-      <h1>Yllen Fernandez</h1>
-      <p>software engineer &middot; tinkerer &middot; Madrid, Spain</p>
-    </div>
-    <div id="header-note">est. 2020</div>
+<a class="skip" href="#episodes">Skip to the episodes</a>
+
+<!-- ===================== TITLE CARD ===================== -->
+<header class="studio">
+  <div class="bars" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
   </div>
 
-  <ul id="topnav">
-    <li><a href="#welcome">Home</a></li>
-    <li><a href="#online">Projects</a></li>
-    <li><a href="#downloads">Downloads</a></li>
-    <li><a href="#writing">Writing</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
+  <div class="onair-row">
+    <span class="onair"><span class="lamp"></span>ON AIR</span>
+    <span class="channel" id="airtime">CH 3 &middot; NOW PLAYING</span>
+  </div>
 
-  <div id="columns">
+  <div class="tv">
+    <div class="tv-screen">
+      <p class="crt-small">&gt; tonight, a program about computers, code &amp; curiosity</p>
+      <h1>The Yllen<br><span>Chronicles</span></h1>
+      <p class="host">with your host <b>Yllen Fernandez</b></p>
+      <p class="crt-small">LIMS engineer &middot; home-lab tinkerer &middot; Madrid, Spain<span class="cursor">&#9608;</span></p>
+    </div>
+    <div class="tv-controls" aria-hidden="true">
+      <span class="knob"></span><span class="knob"></span>
+      <span class="grille"></span>
+    </div>
+  </div>
 
-    <!-- ============ SIDEBAR ============ -->
-    <div id="sidebar">
+  <nav class="guide" aria-label="Program guide">
+    <a href="#episodes">&#9654; Episodes</a>
+    <a href="#host">&#9733; Your host</a>
+    <a href="#newsdesk">&#9998; Newsdesk</a>
+    <a href="#mailbag">&#9993; Mailbag</a>
+  </nav>
+</header>
 
-      <div class="box">
-        <h3>About me</h3>
-        <div class="box-body">
-          <div class="avatar" aria-hidden="true">YF</div>
-          <p><b>Yllen Fernandez</b><br>LIMS Engineer at QBench</p>
-          <p>Building self-hosted infrastructure and open-source tools from a home lab of ThinkPads and Mac servers.</p>
+<div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+<main>
+
+  <!-- ===================== EPISODES ===================== -->
+  <section id="episodes" class="segment">
+    <p class="kicker">Tonight's program guide</p>
+    <h2>Ten episodes you can <em>launch</em> right now</h2>
+    <p class="lede">Every project below runs in your browser: no installs, no floppy disks.
+    Press <b>Tune in</b> to watch it live, or peek behind the scenes at the source.</p>
+
+    <ol class="episodes">
+
+      <li class="ep">
+        <a class="monitor" href="https://apryser.netlify.app" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/cvstudio.jpg" alt="" width="320" height="220" loading="lazy"></span>
+          <span class="badge-new">new!</span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 10 &middot; 2026</p>
+          <h3>CV Studio</h3>
+          <p>Open your CV, edit it like a desktop-publishing pro, and download a fresh PDF.</p>
+          <p class="tags">React &middot; TypeScript &middot; Apryse WebViewer</p>
+          <p class="ep-actions"><a class="tune" href="https://apryser.netlify.app">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/yllen-cv-studio">source</a></p>
         </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://yllenfer.github.io/FreecodeCamp/" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/freecodecamp.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 09 &middot; 2025</p>
+          <h3>freeCodeCamp Projects</h3>
+          <p>A job application form, an event flyer, a blog card, a to-do list and a business card.</p>
+          <p class="tags">HTML &middot; CSS</p>
+          <p class="ep-actions"><a class="tune" href="https://yllenfer.github.io/FreecodeCamp/">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/FreecodeCamp">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://yllen-piano-flash-card.netlify.app" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/piano.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 08 &middot; 2025</p>
+          <h3>Piano Flashcards</h3>
+          <p>A note lands on the staff and you play it on the keyboard. Sight-reading practice, with sound.</p>
+          <p class="tags">JavaScript &middot; VexFlow &middot; Tone.js</p>
+          <p class="ep-actions"><a class="tune" href="https://yllen-piano-flash-card.netlify.app">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/flash-card-app">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://main--elderbot.netlify.app" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/elderbot.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 07 &middot; 2024</p>
+          <h3>Elder Bot</h3>
+          <p>A chatbot that answers questions about the Book of Mormon. Independent project, not affiliated with the Church.</p>
+          <p class="tags">JavaScript &middot; LangChain &middot; OpenAI &middot; Supabase</p>
+          <p class="ep-actions"><a class="tune" href="https://main--elderbot.netlify.app">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/elderbot">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://yllensrecipeapp.netlify.app" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/recipeapp.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 06 &middot; 2023</p>
+          <h3>Recipe App</h3>
+          <p>Browse vegetarian, vegan, keto and paleo recipes, sign up, and save your favourites.</p>
+          <p class="tags">JavaScript &middot; Firebase &middot; Spoonacular API</p>
+          <p class="ep-actions"><a class="tune" href="https://yllensrecipeapp.netlify.app">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/recipeapp">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://preeminent-bonbon-fc0ad6.netlify.app" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/sleepoutside.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 05 &middot; 2023</p>
+          <h3>Sleep Outside</h3>
+          <p>An outdoor-gear shop with product pages, a cart and a checkout. A team project.</p>
+          <p class="tags">JavaScript modules &middot; Vite &middot; localStorage</p>
+          <p class="ep-actions"><a class="tune" href="https://preeminent-bonbon-fc0ad6.netlify.app">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/week02">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://yllenfer.github.io/zengarden/" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/zengarden.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 04 &middot; 2021</p>
+          <h3>CSS Zen Garden</h3>
+          <p>One fixed HTML page, restyled from scratch with nothing but SCSS.</p>
+          <p class="tags">HTML &middot; SCSS</p>
+          <p class="ep-actions"><a class="tune" href="https://yllenfer.github.io/zengarden/">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/zengarden">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://yllenfer.github.io/AdvancedCSS/" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/advancedcss.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 03 &middot; 2021</p>
+          <h3>Advanced CSS</h3>
+          <p>Weekly experiments in optimisation, Sass, linting, icon fonts and CSS Grid.</p>
+          <p class="tags">HTML &middot; CSS &middot; SCSS</p>
+          <p class="ep-actions"><a class="tune" href="https://yllenfer.github.io/AdvancedCSS/">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/AdvancedCSS">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://yllenfer.github.io/group_week06/group_week06.html" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/groupweek06.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 02 &middot; 2021</p>
+          <h3>Fun with HTML Forms</h3>
+          <p>A form-styling group exercise: text fields, radio buttons and dropdowns, all dressed up.</p>
+          <p class="tags">HTML &middot; CSS</p>
+          <p class="ep-actions"><a class="tune" href="https://yllenfer.github.io/group_week06/group_week06.html">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/group_week06">source</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
+        <a class="monitor" href="https://transcendent-gnome-7c3504.netlify.app" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/js30.jpg" alt="" width="320" height="220" loading="lazy"></span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 01 &middot; 2020</p>
+          <h3>The JavaScript Pilot</h3>
+          <p>Where it all began: an Etch-a-Sketch, tabs, a face censor, a currency converter and more, in vanilla JavaScript.</p>
+          <p class="tags">JavaScript &middot; Canvas &middot; Fetch</p>
+          <p class="ep-actions"><a class="tune" href="https://transcendent-gnome-7c3504.netlify.app">Tune in &#9654;</a><a class="src" href="https://github.com/yllenfer/WesbosClass">source</a></p>
+        </div>
+      </li>
+
+    </ol>
+  </section>
+
+  <div class="stripes small" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+  <!-- ===================== HOST / NEWSDESK / MAILBAG ===================== -->
+  <div class="three">
+
+    <section id="host" class="card">
+      <h2 class="card-title">Your host</h2>
+      <div class="host-card">
+        <div class="portrait" aria-hidden="true"><span>YF</span></div>
+        <p><b>Yllen Fernandez</b> is a LIMS engineer at QBench who builds self-hosted
+        infrastructure and open-source tools from a home lab of ThinkPads and Mac servers.</p>
       </div>
+      <p class="mini-h">Next week on the program</p>
+      <ul class="hearts">
+        <li>Mechatronics</li>
+        <li>AI agent orchestration</li>
+        <li>Brain-computer interfaces</li>
+      </ul>
+    </section>
 
-      <div class="box">
-        <h3>Navigation</h3>
-        <ul class="box-links">
-          <li><a href="#online">Try it online</a></li>
-          <li><a href="#servers">Web apps &amp; APIs</a></li>
-          <li><a href="#downloads">Downloads</a></li>
-          <li><a href="#source">Source code</a></li>
-          <li><a href="#writing">Writing</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
+    <section id="newsdesk" class="card">
+      <h2 class="card-title">From the newsdesk</h2>
+      <ul class="news">
+        <li><a href="https://dev.to/opensourceyllen/networking-outside-the-box-my-job-search-journey-sans-linkedin-2agm">Networking Outside the Box: My Job Search Journey sans LinkedIn</a></li>
+        <li><a href="https://dev.to/opensourceyllen/remote-startup-chaos-do-this-and-thrive-23j3">Remote Startup Chaos: Do This and Thrive</a></li>
+        <li><a href="https://dev.to/opensourceyllen/university-over-bootcamp-why-i-chose-traditional-education-for-my-tech-journey-58cb">University over Bootcamp</a></li>
+        <li><a href="https://dev.to/opensourceyllen/lessons-learned-too-late-reflecting-on-university-regrets-582n">Lessons Learned Too Late</a></li>
+        <li><a href="https://dev.to/opensourceyllen/android-studio-3h4j">Android Studio: Guía de introducción</a> <span class="es">ES</span></li>
+      </ul>
+    </section>
 
-      <div class="box">
-        <h3>Currently into</h3>
-        <ul class="box-links plain">
-          <li>Mechatronics</li>
-          <li>AI agent orchestration</li>
-          <li>Brain-computer interfaces</li>
-          <li>Home lab (Docker, Tailscale)</li>
-        </ul>
-      </div>
+    <section id="mailbag" class="card">
+      <h2 class="card-title">Viewer mailbag</h2>
+      <p>Questions, ideas or job offers? Write to the program:</p>
+      <p class="mail"><a href="mailto:yllenfernandez@gmail.com">yllenfernandez@gmail.com</a></p>
+      <ul class="dial">
+        <li><a href="https://github.com/yllenfer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/yllenfernandez">LinkedIn</a></li>
+        <li><a href="https://dev.to/opensourceyllen">dev.to</a></li>
+        <li><a href="https://twitter.com/opensourceyllen">Twitter / X</a></li>
+        <li><a href="https://links.yllen.dev">links.yllen.dev</a></li>
+      </ul>
+    </section>
 
-      <div class="box">
-        <h3>Elsewhere</h3>
-        <ul class="box-links">
-          <li><a href="https://github.com/yllenfer">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/yllenfernandez">LinkedIn</a></li>
-          <li><a href="https://dev.to/opensourceyllen">dev.to</a></li>
-          <li><a href="https://twitter.com/opensourceyllen">Twitter / X</a></li>
-          <li><a href="https://links.yllen.dev">links.yllen.dev</a></li>
-        </ul>
-      </div>
-
-      <div class="badges">
-        <span class="badge b-html"><b>HTML</b>by hand</span>
-        <span class="badge b-css"><b>CSS</b>no libs</span>
-        <span class="badge b-nojs"><b>JS</b>not req.</span>
-        <span class="badge b-made"><b>made</b>in Madrid</span>
-      </div>
-    </div>
-
-    <!-- ============ MAIN ============ -->
-    <div id="content">
-
-      <div class="section" id="welcome">
-        <h2>Welcome!</h2>
-        <p>Hi, I'm Yllen. Thanks for stopping by my little corner of the web.
-        Below is everything I've built over the years, from university
-        coursework to the tools I run at home. Wherever possible you can
-        <b>try the project right in your browser</b> or <b>download it</b>;
-        the rest link to their source code.</p>
-        <p class="updated">Last updated: <b>13 November 2026</b> &nbsp;|&nbsp; <span id="count">29</span> projects listed</p>
-      </div>
-
-      <!-- ---------- Online ---------- -->
-      <div class="section" id="online">
-        <h2>Try it online</h2>
-        <p class="intro">Front-end projects that run entirely in your browser.</p>
-
-        <table class="projects">
-          <tr>
-            <td class="thumb"><a href="https://main--elderbot.netlify.app"><img src="thumbs/elderbot.jpg" alt="Elder Bot screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://main--elderbot.netlify.app">Elder Bot</a></h4>
-              <p>A chatbot that answers questions about the Book of Mormon, using LangChain, OpenAI and Supabase vector search. Independent project, not affiliated with the Church.</p>
-              <p class="meta">JavaScript &middot; Vite &middot; LangChain &middot; Supabase</p>
-              <p class="actions"><a href="https://main--elderbot.netlify.app" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/elderbot">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://apryser.netlify.app"><img src="thumbs/cvstudio.jpg" alt="CV Studio screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://apryser.netlify.app">CV Studio</a> <span class="new">new!</span></h4>
-              <p>Open, edit and download your CV as a PDF, with a classic desktop-publishing look. Built on Apryse WebViewer.</p>
-              <p class="meta">React &middot; TypeScript &middot; Apryse WebViewer</p>
-              <p class="actions"><a href="https://apryser.netlify.app" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/yllen-cv-studio">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://yllensrecipeapp.netlify.app"><img src="thumbs/recipeapp.jpg" alt="Recipe App screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://yllensrecipeapp.netlify.app">Recipe App</a></h4>
-              <p>Browse vegetarian, vegan, keto and paleo recipes from the Spoonacular API, sign up with Firebase and save your favourites.</p>
-              <p class="meta">JavaScript &middot; Vite &middot; Firebase &middot; REST API</p>
-              <p class="actions"><a href="https://yllensrecipeapp.netlify.app" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/recipeapp">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://yllen-piano-flash-card.netlify.app"><img src="thumbs/piano.jpg" alt="Piano Flashcards screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://yllen-piano-flash-card.netlify.app">Piano Flashcards</a></h4>
-              <p>Practise reading sheet music: a note appears on the staff and you play it on the on-screen keyboard.</p>
-              <p class="meta">JavaScript &middot; VexFlow &middot; Tone.js</p>
-              <p class="actions"><a href="https://yllen-piano-flash-card.netlify.app" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/flash-card-app">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://preeminent-bonbon-fc0ad6.netlify.app"><img src="thumbs/sleepoutside.jpg" alt="Sleep Outside screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://preeminent-bonbon-fc0ad6.netlify.app">Sleep Outside</a></h4>
-              <p>An outdoor-gear store with product listings, product pages, a cart and checkout. Team project for WDD 330.</p>
-              <p class="meta">JavaScript modules &middot; Vite &middot; localStorage</p>
-              <p class="actions"><a href="https://preeminent-bonbon-fc0ad6.netlify.app" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/week02">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://transcendent-gnome-7c3504.netlify.app"><img src="thumbs/js30.jpg" alt="JavaScript exercises screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://transcendent-gnome-7c3504.netlify.app">JavaScript Playground (2020)</a></h4>
-              <p>Small vanilla-JS experiments from Wes Bos' course: an Etch-a-Sketch, tabs, a terms scroller, a face censor, a currency converter, a dad-joke fetcher and more.</p>
-              <p class="meta">Vanilla JavaScript &middot; Canvas &middot; Fetch</p>
-              <p class="actions"><a href="https://transcendent-gnome-7c3504.netlify.app" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/WesbosClass">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://yllenfer.github.io/zengarden/"><img src="thumbs/zengarden.jpg" alt="CSS Zen Garden screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://yllenfer.github.io/zengarden/">CSS Zen Garden</a></h4>
-              <p>My take on the classic CSS Zen Garden: a fixed HTML page restyled purely with SCSS.</p>
-              <p class="meta">HTML &middot; SCSS</p>
-              <p class="actions"><a href="https://yllenfer.github.io/zengarden/" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/zengarden">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://yllenfer.github.io/AdvancedCSS/"><img src="thumbs/advancedcss.jpg" alt="Advanced CSS screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://yllenfer.github.io/AdvancedCSS/">Advanced CSS coursework</a></h4>
-              <p>Weekly assignments from BYU-I's Advanced CSS class: optimisation, Sass, linting, icon fonts and CSS Grid layouts.</p>
-              <p class="meta">HTML &middot; CSS &middot; SCSS &middot; Grid</p>
-              <p class="actions"><a href="https://yllenfer.github.io/AdvancedCSS/" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/AdvancedCSS">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://yllenfer.github.io/FreecodeCamp/"><img src="thumbs/freecodecamp.jpg" alt="freeCodeCamp screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://yllenfer.github.io/FreecodeCamp/">freeCodeCamp projects</a></h4>
-              <p>Certification projects: a job application form, an event flyer, a blog post card, a to-do list and a business card.</p>
-              <p class="meta">HTML &middot; CSS</p>
-              <p class="actions"><a href="https://yllenfer.github.io/FreecodeCamp/" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/FreecodeCamp">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><a href="https://yllenfer.github.io/group_week06/group_week06.html"><img src="thumbs/groupweek06.jpg" alt="Group assignment screenshot" width="160" height="110" loading="lazy"></a></td>
-            <td>
-              <h4><a href="https://yllenfer.github.io/group_week06/group_week06.html">HTML forms (group assignment)</a></h4>
-              <p>A form-styling group exercise from CS 213 at BYU-I.</p>
-              <p class="meta">HTML &middot; CSS</p>
-              <p class="actions"><a href="https://yllenfer.github.io/group_week06/group_week06.html" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/group_week06">source</a></p>
-            </td>
-          </tr>
-        </table>
-      </div>
-
-      <!-- ---------- Servers ---------- -->
-      <div class="section" id="servers">
-        <h2>Web apps &amp; APIs</h2>
-        <p class="intro">Full-stack apps with a server and database. They run on free hosting
-        that naps when idle, so <b>the first visit can take about 30 seconds</b> to wake up.
-        Demo data resets on restart.</p>
-
-        <table class="projects">
-          <tr>
-            <td class="thumb"><div class="icon i-php">PHP</div></td>
-            <td>
-              <h4><a href="https://phpmotors.onrender.com/phpmotors/">PHP Motors</a></h4>
-              <p>A car dealership site with an inventory, vehicle detail pages, user accounts, reviews and an admin area for uploading images. Built for CSE 340.</p>
-              <p class="meta">PHP 8 &middot; MySQL/MariaDB &middot; MVC</p>
-              <p class="actions"><a href="https://phpmotors.onrender.com/phpmotors/" class="btn">Launch &raquo;</a> <a href="https://github.com/yllenfer/phpmotors">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-api">API</div></td>
-            <td>
-              <h4><a href="https://voltapi.onrender.com/docs">VoltAPI</a></h4>
-              <p>An open-source REST API that scrapes electricity tariffs from Spanish providers (Iberdrola, Endesa, Pepe Energy) for Home Assistant sensors.</p>
-              <p class="meta">Python &middot; FastAPI &middot; SQLModel &middot; APScheduler</p>
-              <p class="actions"><a href="https://voltapi.onrender.com/docs" class="btn">Open API docs &raquo;</a> <a href="https://github.com/yllenfer/voltapi">source</a></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-py">Py</div></td>
-            <td>
-              <h4><a href="https://hair-advisor.onrender.com/">Hair Advisor</a></h4>
-              <p>A privacy-first hair-care advisor: rules-based advice out of the box, with optional photo-aware tips from a self-hosted vision model. Photos are never stored.</p>
-              <p class="meta">Python &middot; FastAPI &middot; Pillow</p>
-              <p class="actions"><a href="https://hair-advisor.onrender.com/" class="btn">Launch &raquo;</a> <span class="private">private repo</span></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-net">.NET</div></td>
-            <td>
-              <h4><a href="https://contoso-university.onrender.com/">Contoso University</a></h4>
-              <p>Students, courses, instructors and departments with sorting, filtering, paging and concurrency handling.</p>
-              <p class="meta">ASP.NET Core MVC &middot; Entity Framework Core</p>
-              <p class="actions"><a href="https://contoso-university.onrender.com/" class="btn">Launch &raquo;</a> <span class="private">private repo</span></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-net">.NET</div></td>
-            <td>
-              <h4><a href="https://my-scripture-journal.onrender.com/">My Scripture Journal</a></h4>
-              <p>Keep notes on scripture passages and filter them by book.</p>
-              <p class="meta">ASP.NET Core Razor Pages &middot; EF Core</p>
-              <p class="actions"><a href="https://my-scripture-journal.onrender.com/" class="btn">Launch &raquo;</a> <span class="private">private repo</span></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-net">.NET</div></td>
-            <td>
-              <h4><a href="https://mvcmovie.onrender.com/Movies">MVC Movie</a></h4>
-              <p>A movie catalogue with genre filtering, search, ratings and poster images.</p>
-              <p class="meta">ASP.NET Core MVC &middot; EF Core</p>
-              <p class="actions"><a href="https://mvcmovie.onrender.com/Movies" class="btn">Launch &raquo;</a> <span class="private">private repo</span></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-net">.NET</div></td>
-            <td>
-              <h4><a href="https://razorpagesmovie.onrender.com/Movies">Razor Pages Movie</a></h4>
-              <p>The same movie catalogue built the Razor Pages way, with validation and data annotations.</p>
-              <p class="meta">ASP.NET Core Razor Pages &middot; EF Core</p>
-              <p class="actions"><a href="https://razorpagesmovie.onrender.com/Movies" class="btn">Launch &raquo;</a> <span class="private">private repo</span></p>
-            </td>
-          </tr>
-          <tr>
-            <td class="thumb"><div class="icon i-api">API</div></td>
-            <td>
-              <h4><a href="https://bookstore-api.onrender.com/swagger">BookStore API</a></h4>
-              <p>A CRUD web API for books, backed by MongoDB (in-memory store for the demo). Try it from the Swagger page.</p>
-              <p class="meta">ASP.NET Core Web API &middot; MongoDB &middot; Swagger</p>
-              <p class="actions"><a href="https://bookstore-api.onrender.com/swagger" class="btn">Open Swagger &raquo;</a> <span class="private">private repo</span></p>
-            </td>
-          </tr>
-        </table>
-      </div>
-
-      <!-- ---------- Downloads ---------- -->
-      <div class="section" id="downloads">
-        <h2>Downloads</h2>
-        <p class="intro">Android and desktop apps. Android APKs install once you allow
-        "unknown sources"; Windows builds are zip files, so unzip and run the <tt>.exe</tt>.</p>
-
-        <table class="downloads">
-          <tr><th>Program</th><th>What it is</th><th>Platform</th><th></th></tr>
-          <tr>
-            <td><b>Madrid Recicla</b></td>
-            <td>Scan a piece of waste to find the right bin, and find nearby <i>Puntos Limpios</i> on a map. Kotlin + Jetpack Compose + Gemini.</td>
-            <td><span class="os android">Android</span></td>
-            <td><a href="https://github.com/yllenfer/Madrid-Recycles/releases/latest" class="btn">Download</a></td>
-          </tr>
-          <tr>
-            <td><b>Mobile Shop</b></td>
-            <td>A shopping app with products, a cart, checkout, chat and notifications on Firebase. Java.</td>
-            <td><span class="os android">Android</span></td>
-            <td><a href="https://github.com/yllenfer/MobileApp/releases/latest" class="btn">Download</a></td>
-          </tr>
-          <tr>
-            <td><b>Volunteering App</b></td>
-            <td>Helps people find local associations and track their volunteering hours. Java + Firebase.</td>
-            <td><span class="os android">Android</span></td>
-            <td><a href="https://github.com/yllenfer/Volunteering-App">source</a> <span class="soon">build soon</span></td>
-          </tr>
-          <tr>
-            <td><b>MegaDesk</b></td>
-            <td>Desk price quotes by size, drawers, material and rush order, saved and searchable. C# Windows Forms.</td>
-            <td><span class="os win">Windows</span></td>
-            <td><a href="https://github.com/yllenfer/MegaDesk/releases/latest" class="btn">Download</a></td>
-          </tr>
-          <tr>
-            <td><b>Math Quiz</b></td>
-            <td>A timed arithmetic quiz game. C# Windows Forms, from CIT 365.</td>
-            <td><span class="os win">Windows</span></td>
-            <td><a href="https://github.com/yllenfer/CIT365-S12023-YllenFernandez/releases/latest" class="btn">Download</a></td>
-          </tr>
-          <tr>
-            <td><b>Asteroids</b></td>
-            <td>Shoot asteroids that split into smaller pieces. Python + Arcade.</td>
-            <td><span class="os win">Windows</span></td>
-            <td><a href="https://github.com/yllenfer/AsteroidsProject/releases/latest" class="btn">Download</a></td>
-          </tr>
-          <tr>
-            <td><b>Frogger</b></td>
-            <td>Cross the road, dodge cars and grab coins. Team final project for CSE 210. Python + Arcade.</td>
-            <td><span class="os win">Windows</span></td>
-            <td><a href="https://github.com/yllenfer/cse210-project/releases/latest" class="btn">Download</a></td>
-          </tr>
-        </table>
-      </div>
-
-      <!-- ---------- Source ---------- -->
-      <div class="section" id="source">
-        <h2>Source code</h2>
-        <p class="intro">Scripts, console programs and work in progress that you run yourself.</p>
-        <ul class="srclist">
-          <li><a href="https://github.com/yllenfer/joblisting"><b>Job Listing Automation</b></a>: finds job posts via the Google Search API, stores them in Airtable and publishes them to a Jboard site. <i>Python</i></li>
-          <li><a href="https://github.com/yllenfer/cse210-Team02"><b>CSE 210 team games</b></a>: console and terminal games built as a team: Jumper, Dice, Robot Finds Kitten, Speed, Snake, Mastermind and Tic-Tac-Toe. <i>Python</i></li>
-          <li><a href="https://github.com/yllenfer/FightGame"><b>Fight Game</b></a>: a 2D battle game, still under construction. <i>Python + Pygame</i></li>
-          <li><b>Notes</b>: a cross-platform note-taking app for Android and iOS. <i>C# + Xamarin.Forms</i> <span class="private">private repo</span></li>
-        </ul>
-      </div>
-
-      <!-- ---------- Writing ---------- -->
-      <div class="section" id="writing">
-        <h2>Writing</h2>
-        <ul class="srclist">
-          <li><a href="https://dev.to/opensourceyllen/networking-outside-the-box-my-job-search-journey-sans-linkedin-2agm">Networking Outside the Box: My Job Search Journey sans LinkedIn</a></li>
-          <li><a href="https://dev.to/opensourceyllen/remote-startup-chaos-do-this-and-thrive-23j3">Remote Startup Chaos: Do This and Thrive</a></li>
-          <li><a href="https://dev.to/opensourceyllen/university-over-bootcamp-why-i-chose-traditional-education-for-my-tech-journey-58cb">University over Bootcamp: Why I Chose Traditional Education</a></li>
-          <li><a href="https://dev.to/opensourceyllen/lessons-learned-too-late-reflecting-on-university-regrets-582n">Lessons Learned Too Late: Reflecting on University Regrets</a></li>
-          <li><a href="https://dev.to/opensourceyllen/android-studio-3h4j">Android Studio: Guía de introducción</a> <i>(en español)</i></li>
-        </ul>
-      </div>
-
-      <!-- ---------- Contact ---------- -->
-      <div class="section" id="contact">
-        <h2>Contact</h2>
-        <p>The best way to reach me is by e-mail:
-        <a href="mailto:yllenfernandez@gmail.com"><b>yllenfernandez@gmail.com</b></a>.
-        You can also find me on <a href="https://www.linkedin.com/in/yllenfernandez">LinkedIn</a>
-        or <a href="https://github.com/yllenfer">GitHub</a>.</p>
-      </div>
-
-    </div>
   </div>
+</main>
 
-  <div id="footer">
-    &copy; 2026 Yllen Fernandez &middot; hand-coded in a text editor &middot;
-    <a href="#page">back to top &uarr;</a>
-  </div>
-</div>
+<footer class="credits">
+  <p class="script">Stay tuned!</p>
+  <p>This program was made possible by curiosity, coffee, and viewers like you.</p>
+  <p class="fine">&copy; 2026 Yllen Fernandez &middot; produced in Madrid &middot; <a href="#top">rewind &#9198;</a></p>
+</footer>
+
+<script>
+  // A tiny "now playing" clock in the corner, like a station ident.
+  (function () {
+    var el = document.getElementById('airtime');
+    if (!el) return;
+    function tick() {
+      var t = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+      el.textContent = 'CH 3 · ' + t + ' · NOW PLAYING';
+    }
+    tick(); setInterval(tick, 30000);
+  })();
+</script>
 </body>
 </html>
