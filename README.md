@@ -1,12 +1,13 @@
-# The Elena Chronicles — personal home page
+# Elena Fernandez — personal site
 
-A mid-80s computer-TV-show themed portfolio (pastel edition) listing the projects
-you can launch in the browser. Live at https://computerchronicles.yllen.dev.
+A retro-desktop personal site: icons open windows for projects you can launch in
+the browser, the homelab, the workbench, lab notes and what I am learning. Live at https://computerchronicles.yllen.dev.
 
 Plain HTML + CSS, no build step. Open `index.html` in a browser to preview.
 
 - `index.html` – the page (projects are listed directly in the HTML)
 - `style.css` – styles
+- `desktop.js` – turns the page into a draggable-window desktop on wide screens
 - `thumbs/` – 320×220 project screenshots
 
 ## Hosting
