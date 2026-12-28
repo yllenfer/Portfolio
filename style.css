@@ -1,5 +1,5 @@
 /* Elena Fernandez :: retro desktop
-   Forest-green desktop, cream windows, bubblegum-pink title bars. */
+   Forest-green desktop, cream windows, warm-yellow title bars, lime buttons. */
 
 :root {
   --desk: #29362B;
@@ -8,8 +8,8 @@
   --paper: #fffdf7;
   --ink: #161616;
   --muted: #5c5a52;
-  --pink: #ff8ac4;
-  --pink-ink: #6b1840;
+  --yellow: #f6d55c;
+  --yellow-ink: #4a3b00;
   --lime: #9be02a;
   --lime-ink: #213a00;
   --butter: #fdf1a8;
@@ -30,10 +30,10 @@ body {
     linear-gradient(45deg, var(--desk-2) 25%, transparent 25%, transparent 75%, var(--desk-2) 75%);
   background-size: 4px 4px; background-position: 0 0, 2px 2px;
 }
-a { color: var(--pink-ink); text-underline-offset: 3px; text-decoration-thickness: 2px; text-decoration-color: var(--pink); }
-a:hover { background: var(--pink); color: var(--ink); }
+a { color: #1f4d17; text-underline-offset: 3px; text-decoration-thickness: 2px; text-decoration-color: var(--lime); }
+a:hover { background: var(--yellow); color: var(--ink); }
 :focus-visible { outline: 3px solid var(--lime); outline-offset: 2px; }
-.skip { position: absolute; left: -999px; top: 4px; z-index: 999; background: var(--pink); color: var(--ink); padding: 6px 10px; border: var(--line); }
+.skip { position: absolute; left: -999px; top: 4px; z-index: 999; background: var(--yellow); color: var(--ink); padding: 6px 10px; border: var(--line); }
 .skip:focus { left: 8px; }
 
 /* ---------------- menu bar ---------------- */
@@ -44,7 +44,7 @@ a:hover { background: var(--pink); color: var(--ink); }
   background: var(--cream); border-bottom: var(--line);
   font-size: 14px;
 }
-.logo { color: var(--pink); font-size: 20px; -webkit-text-stroke: 1px var(--ink); }
+.logo { color: var(--yellow); font-size: 20px; -webkit-text-stroke: 1px var(--ink); }
 .who { font-family: Silkscreen, monospace; font-weight: 400; font-size: 15px; letter-spacing: .5px; }
 .menubar nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
 .menubar nav a { color: var(--ink); text-decoration: none; padding: 4px 10px; border-radius: 4px; white-space: nowrap; }
@@ -66,7 +66,7 @@ a:hover { background: var(--pink); color: var(--ink); }
 .icon svg { width: 44px; height: 44px; filter: drop-shadow(2px 2px 0 rgba(0,0,0,.45)); }
 .icon span { padding: 0 5px; border-radius: 3px; }
 .icon:hover { background: none; color: #fff; }
-.icon:hover span, .icon.sel span, .icon:focus-visible span { background: var(--pink); color: var(--ink); }
+.icon:hover span, .icon.sel span, .icon:focus-visible span { background: var(--yellow); color: var(--ink); }
 
 /* ---------------- windows ---------------- */
 .window {
@@ -78,15 +78,15 @@ a:hover { background: var(--pink); color: var(--ink); }
   height: 32px; padding: 0 10px;
   background:
     repeating-linear-gradient(180deg, var(--ink) 0 1px, transparent 1px 4px) 44px 9px / calc(100% - 88px) 14px no-repeat,
-    var(--pink);
+    var(--yellow);
   border-bottom: var(--line);
 }
 .titlebar h2 {
-  margin: 0 auto; padding: 0 10px; background: var(--pink); position: relative; z-index: 1;
+  margin: 0 auto; padding: 0 10px; background: var(--yellow); position: relative; z-index: 1;
   font: 400 15px/32px Silkscreen, monospace; letter-spacing: .5px; white-space: nowrap;
 }
 .titlebar .count {
-  position: absolute; right: 10px; background: var(--pink); padding-left: 8px;
+  position: absolute; right: 10px; background: var(--yellow); padding-left: 8px;
   font: 12px "IBM Plex Mono", monospace; z-index: 1;
 }
 .close {
@@ -101,23 +101,23 @@ a:hover { background: var(--pink); color: var(--ink); }
 
 /* welcome */
 .welcome .big { font: 800 30px/1.1 Inter, sans-serif; letter-spacing: -.5px; margin-bottom: 10px; }
-.smile { color: var(--pink); -webkit-text-stroke: 1px var(--ink); }
+.smile { color: var(--yellow); -webkit-text-stroke: 1px var(--ink); }
 .prompt {
   font: 14px/1.5 "IBM Plex Mono", monospace; color: #e9f5e3;
   background: var(--desk); border: var(--line); border-radius: 4px; padding: 10px 12px;
 }
 .prompt span:first-child { color: var(--lime); }
-.prompt .out { color: var(--pink); }
+.prompt .out { color: var(--yellow); }
 .caret { display: inline-block; width: 8px; height: 15px; margin-left: 4px; vertical-align: -2px; background: #e9f5e3; animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 
 /* buttons + tags */
 .btn {
   display: inline-block; padding: 5px 16px; border-radius: 999px;
-  background: var(--pink); color: var(--ink); font-weight: 600; font-size: 14px; text-decoration: none;
+  background: var(--lime); color: var(--ink); font-weight: 600; font-size: 14px; text-decoration: none;
   border: var(--line); box-shadow: 2px 2px 0 var(--ink);
 }
-.btn:hover { background: var(--lime); color: var(--ink); }
+.btn:hover { background: var(--yellow); color: var(--ink); }
 .btn:active { transform: translate(2px,2px); box-shadow: none; }
 .big-btn { font-size: 15px; padding: 8px 18px; overflow-wrap: anywhere; }
 .tag {
@@ -132,7 +132,7 @@ a:hover { background: var(--pink); color: var(--ink); }
   display: grid; grid-template-columns: 150px 1fr; gap: 14px; align-items: start;
   padding: 12px; border: 1.5px solid var(--ink); border-radius: 6px; background: #fff;
 }
-.file:hover { background: #fff4fa; }
+.file:hover { background: #fdfbea; }
 .file img { width: 100%; height: auto; display: block; border: 1.5px solid var(--ink); border-radius: 3px; image-rendering: auto; }
 .file h3 { margin: 0 0 4px; font-size: 17px; font-weight: 800; letter-spacing: -.2px; }
 .file p { margin: 0 0 6px; font-size: 14px; }
@@ -146,12 +146,12 @@ a:hover { background: var(--pink); color: var(--ink); }
 .server header { display: flex; align-items: center; gap: 10px; }
 .server h3 { margin: 0; font: 400 15px Silkscreen, monospace; color: #fff; }
 .spec { margin: 4px 0 8px; font: 12px/1.4 "IBM Plex Mono", monospace; color: var(--lime); }
-.server h4 { margin: 10px 0 4px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--pink); }
+.server h4 { margin: 10px 0 4px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--yellow); }
 .chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; }
 .chips span { font-size: 12.5px; padding: 1px 8px; border-radius: 999px; background: var(--cream); color: var(--ink); border: 1.5px solid var(--ink); }
 .leds { display: flex; gap: 4px; }
 .leds i { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); animation: blink 1.6s steps(1) infinite; }
-.leds i:nth-child(2) { background: var(--pink); animation-duration: 2.2s; }
+.leds i:nth-child(2) { background: var(--yellow); animation-duration: 2.2s; }
 .leds i:nth-child(3) { animation-duration: 3s; }
 
 /* workbench */
@@ -160,7 +160,7 @@ a:hover { background: var(--pink); color: var(--ink); }
 .polaroids li:nth-child(even) { transform: rotate(1.5deg); }
 .photo {
   aspect-ratio: 1; display: grid; place-items: center; text-align: center;
-  background: repeating-linear-gradient(45deg, #ffe0ef 0 8px, #fff7fb 8px 16px);
+  background: repeating-linear-gradient(45deg, #eef4d6 0 8px, #fbfcf1 8px 16px);
   font: 12px/1.3 "IBM Plex Mono", monospace; color: var(--muted);
 }
 .polaroids p { margin: 6px 0 4px; text-align: center; font-size: 13px; font-weight: 600; }
@@ -170,7 +170,7 @@ a:hover { background: var(--pink); color: var(--ink); }
 .body > .sub:first-child { margin-top: 0; }
 .notes { margin: 0; padding-left: 18px; font-size: 14px; }
 .notes li { margin: 0 0 8px; }
-.notes li::marker { content: "\2665  "; color: var(--pink); }
+.notes li::marker { content: "\2665  "; color: var(--yellow); }
 
 /* learning */
 .progress { list-style: none; margin: 0; padding: 0; }
