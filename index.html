@@ -23,6 +23,7 @@
     <a href="#win-projects" data-open="win-projects">Projects</a>
     <a href="#win-homelab" data-open="win-homelab">Homelab</a>
     <a href="#win-bench" data-open="win-bench">Workbench</a>
+    <a href="#win-hobbies" data-open="win-hobbies">Hobbies</a>
     <a href="#win-notes" data-open="win-notes">Notes</a>
     <a href="#win-learning" data-open="win-learning">Learning</a>
     <a href="#win-mail" data-open="win-mail">Contact</a>
@@ -43,6 +44,9 @@
     <li><a class="icon" href="#win-bench" data-open="win-bench">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="12" width="26" height="15" fill="#fdf1a8" stroke="#111" stroke-width="2"/><path d="M11 12V8h10v4" fill="none" stroke="#111" stroke-width="2"/><rect x="3" y="17" width="26" height="3" fill="#f6d55c" stroke="#111" stroke-width="2"/></svg>
       <span>Workbench</span></a></li>
+    <li><a class="icon" href="#win-hobbies" data-open="win-hobbies">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="12" width="14" height="17" rx="2" fill="#9be02a" stroke="#111" stroke-width="2"/><rect x="12" y="15" width="8" height="5" fill="#29362B"/><path d="M19 12V3" stroke="#111" stroke-width="2"/><path d="M24 4a7 7 0 0 1 0 9M27 2a11 11 0 0 1 0 13" fill="none" stroke="#f6d55c" stroke-width="2"/><circle cx="16" cy="25" r="1.5" fill="#111"/></svg>
+      <span>Hobbies</span></a></li>
     <li><a class="icon" href="#win-notes" data-open="win-notes">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="3" width="19" height="26" fill="#f6f0e2" stroke="#111" stroke-width="2"/><path d="M11 10h11M11 15h11M11 20h7" stroke="#29362B" stroke-width="2"/><path d="M4 7h5M4 13h5M4 19h5M4 25h5" stroke="#111" stroke-width="2"/></svg>
       <span>Lab notes</span></a></li>
@@ -61,7 +65,7 @@
     <div class="body welcome">
       <p class="big">Hi, I'm Elena <span class="smile">:)</span></p>
       <p>I'm a LIMS engineer in Madrid. Off the clock I run a little fleet of home servers,
-      open up laptops with a spudger, and build small things for the web.</p>
+      open up laptops with a spudger, chat over a LoRa mesh, and build small things for the web.</p>
       <p>Click an icon to poke around, or use the menu up top.
       A good place to start is <a href="#win-projects" data-open="win-projects">Projects</a>.</p>
       <p class="prompt"><span>elena@home:~$</span> uptime<br>
@@ -210,6 +214,35 @@
         <li><div class="photo"><span>photo<br>coming soon</span></div><p>The server shelf</p></li>
         <li><div class="photo"><span>photo<br>coming soon</span></div><p>Single-board computers</p></li>
         <li><div class="photo"><span>photo<br>coming soon</span></div><p>Latest repair</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="window" id="win-hobbies" aria-labelledby="t-hobbies" data-x="0.22" data-y="80" data-w="600">
+    <div class="titlebar"><button class="close" aria-label="Close window" type="button"></button><h2 id="t-hobbies">Hobbies</h2><span class="count">4 items</span></div>
+    <div class="body">
+      <p class="hint">What I get up to when the laptop is closed (and sometimes when it isn't).</p>
+      <ul class="hobbies">
+        <li class="hobby">
+          <div class="photo"><span>photo<br>coming soon</span></div>
+          <div><h3>Meshtastic</h3>
+          <p>I'm part of the Meshtastic community: little LoRa radios that pass text messages between each other, no cell towers or internet needed. My node is a <b>Wio Tracker L1</b>.</p></div>
+        </li>
+        <li class="hobby">
+          <div class="photo"><span>photo<br>coming soon</span></div>
+          <div><h3>Homesteading</h3>
+          <p>Learning to grow, make and mend more of what I use, one small project at a time.</p></div>
+        </li>
+        <li class="hobby">
+          <div class="photo"><span>photo<br>coming soon</span></div>
+          <div><h3>Self-reliance</h3>
+          <p>Being able to fix, build and keep running the things I depend on, from laptops to radios.</p></div>
+        </li>
+        <li class="hobby">
+          <div class="photo"><span>photo<br>coming soon</span></div>
+          <div><h3>Digital sovereignty</h3>
+          <p>Owning my data instead of renting it: my photos, music, files and code all live on hardware at home.</p></div>
+        </li>
       </ul>
     </div>
   </section>
