@@ -204,7 +204,7 @@ a:hover { background: var(--yellow); color: var(--ink); }
 .is-desk .window { position: absolute; margin: 0; display: flex; flex-direction: column; max-height: calc(100% - 40px); }
 .is-desk .window[hidden] { display: none; }
 .is-desk .window .body { overflow: auto; }
-.is-desk .titlebar { cursor: grab; flex: none; touch-action: none; }
+.is-desk .titlebar { cursor: grab; flex: none; touch-action: none; user-select: none; -webkit-user-select: none; }
 .is-desk .dragging .titlebar { cursor: grabbing; }
 .is-desk .close { display: block; }
 .is-desk .window.front { box-shadow: 6px 6px 0 var(--ink); }
@@ -236,3 +236,18 @@ a:hover { background: var(--yellow); color: var(--ink); }
 .hobby h3 { margin: 0 0 4px; font: 400 15px Silkscreen, monospace; }
 .hobby p { margin: 0; font-size: 14px; }
 @media (max-width: 560px) { .hobby { grid-template-columns: 90px 1fr; } }
+
+/* resizable windows (desktop mode) */
+.grip { display: none; }
+.is-desk .window .body { flex: 1 1 auto; min-height: 0; }
+.is-desk .grip {
+  display: block; position: absolute; right: 0; bottom: 0; z-index: 2;
+  width: 18px; height: 18px; cursor: nwse-resize; touch-action: none;
+  background:
+    linear-gradient(135deg, transparent 0 45%, var(--ink) 45% 52%, transparent 52% 62%, var(--ink) 62% 69%, transparent 69% 79%, var(--ink) 79% 86%, transparent 86%),
+    var(--cream);
+  border-left: 1.5px solid var(--ink); border-top: 1.5px solid var(--ink); border-top-left-radius: 3px;
+}
+.is-desk .window.front .grip { background-color: var(--yellow); }
+.is-desk .resizing, .is-desk .resizing * { user-select: none; cursor: nwse-resize !important; }
+.is-desk .window.max { border-radius: 4px; }

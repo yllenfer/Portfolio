@@ -68,27 +68,74 @@
     w.addEventListener('pointerdown', function () { if (enabled) front(w); });
   });
 
-  // dragging by the title bar
-  var drag = null;
+  // every window gets a size box in its bottom-right corner
+  var MIN_W = 280, MIN_H = 160;
+  wins.forEach(function (w) {
+    var g = document.createElement('span');
+    g.className = 'grip'; g.setAttribute('aria-hidden', 'true'); g.title = 'Drag to resize';
+    w.appendChild(g);
+  });
+
+  // dragging by the title bar, resizing by the size box
+  var drag = null, size = null;
   desk.addEventListener('pointerdown', function (e) {
     if (!enabled) return;
+    var grip = e.target.closest('.grip');
+    if (grip) {
+      var r = grip.parentElement;
+      size = { w: r, sx: e.clientX, sy: e.clientY, sw: r.offsetWidth, sh: r.offsetHeight };
+      r.classList.add('resizing'); r.classList.remove('max');
+      grip.setPointerCapture(e.pointerId); e.preventDefault();
+      return;
+    }
     var bar = e.target.closest('.titlebar');
     if (!bar || e.target.closest('button')) return;
     var w = bar.parentElement;
     drag = { w: w, dx: e.clientX - w.offsetLeft, dy: e.clientY - w.offsetTop };
-    w.classList.add('dragging'); bar.setPointerCapture(e.pointerId);
+    w.classList.add('dragging'); bar.setPointerCapture(e.pointerId); e.preventDefault();
   });
   desk.addEventListener('pointermove', function (e) {
+    var W = desk.clientWidth, H = desk.clientHeight, w;
+    if (size) {
+      w = size.w;
+      var nw = Math.max(MIN_W, Math.min(size.sw + e.clientX - size.sx, W - w.offsetLeft - 8));
+      var nh = Math.max(MIN_H, Math.min(size.sh + e.clientY - size.sy, H - w.offsetTop - 8));
+      w.style.width = nw + 'px'; w.style.height = nh + 'px'; w.style.maxHeight = 'none';
+      w.dataset.sized = '1';
+      return;
+    }
     if (!drag) return;
-    var W = desk.clientWidth, H = desk.clientHeight, w = drag.w;
+    w = drag.w;
     var x = Math.max(-w.offsetWidth + 80, Math.min(e.clientX - drag.dx, W - 80));
     var y = Math.max(0, Math.min(e.clientY - drag.dy, H - 40));
     w.style.left = x + 'px'; w.style.top = y + 'px';
-    w.style.maxHeight = Math.max(200, H - y - 20) + 'px';
+    if (!w.dataset.sized) w.style.maxHeight = Math.max(200, H - y - 20) + 'px';
   });
-  function stop() { if (drag) { drag.w.classList.remove('dragging'); drag = null; } }
+  function stop() {
+    if (drag) { drag.w.classList.remove('dragging'); drag = null; }
+    if (size) { size.w.classList.remove('resizing'); size = null; }
+  }
   desk.addEventListener('pointerup', stop);
   desk.addEventListener('pointercancel', stop);
+
+  // double-click a title bar to maximise / restore
+  desk.addEventListener('dblclick', function (e) {
+    if (!enabled) return;
+    var bar = e.target.closest('.titlebar');
+    if (!bar || e.target.closest('button')) return;
+    var w = bar.parentElement;
+    if (w.classList.contains('max')) {
+      var p = JSON.parse(w.dataset.prev || '{}');
+      ['left', 'top', 'width', 'height', 'maxHeight'].forEach(function (k) { w.style[k] = p[k] || ''; });
+      w.classList.remove('max');
+    } else {
+      w.dataset.prev = JSON.stringify({ left: w.style.left, top: w.style.top, width: w.style.width, height: w.style.height, maxHeight: w.style.maxHeight });
+      w.style.left = '8px'; w.style.top = '8px';
+      w.style.width = (desk.clientWidth - 16) + 'px'; w.style.height = (desk.clientHeight - 16) + 'px';
+      w.style.maxHeight = 'none'; w.classList.add('max');
+    }
+    front(w);
+  });
 
   // Escape closes the front window
   document.addEventListener('keydown', function (e) {
