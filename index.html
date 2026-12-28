@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Yllen Chronicles</title>
-<meta name="description" content="A program about computers, code and curiosity, hosted by Yllen Fernandez. Tune in to ten projects you can launch right in your browser.">
+<title>The Elena Chronicles</title>
+<meta name="description" content="A program about computers, code and curiosity, hosted by Elena Fernandez: browser-launchable projects, a homelab tour, the workbench and what is next on the learning list.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Righteous&family=VT323&family=Pacifico&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -29,9 +29,9 @@
   <div class="tv">
     <div class="tv-screen">
       <p class="crt-small">&gt; tonight, a program about computers, code &amp; curiosity</p>
-      <h1>The Yllen<br><span>Chronicles</span></h1>
-      <p class="host">with your host <b>Yllen Fernandez</b></p>
-      <p class="crt-small">LIMS engineer &middot; home-lab tinkerer &middot; Madrid, Spain<span class="cursor">&#9608;</span></p>
+      <h1>The Elena<br><span>Chronicles</span></h1>
+      <p class="host">with your host <b>Elena Fernandez</b></p>
+      <p class="crt-small">LIMS engineer &middot; homelabber &middot; fixer of things &middot; Madrid<span class="cursor">&#9608;</span></p>
     </div>
     <div class="tv-controls" aria-hidden="true">
       <span class="knob"></span><span class="knob"></span>
@@ -41,8 +41,9 @@
 
   <nav class="guide" aria-label="Program guide">
     <a href="#episodes">&#9654; Episodes</a>
-    <a href="#host">&#9733; Your host</a>
-    <a href="#newsdesk">&#9998; Newsdesk</a>
+    <a href="#homelab">&#9881; Homelab</a>
+    <a href="#workbench">&#9874; Workbench</a>
+    <a href="#learning">&#9733; Learning</a>
     <a href="#mailbag">&#9993; Mailbag</a>
   </nav>
 </header>
@@ -54,16 +55,29 @@
   <!-- ===================== EPISODES ===================== -->
   <section id="episodes" class="segment">
     <p class="kicker">Tonight's program guide</p>
-    <h2>Ten episodes you can <em>launch</em> right now</h2>
+    <h2>Eleven episodes you can <em>launch</em> right now</h2>
     <p class="lede">Every project below runs in your browser: no installs, no floppy disks.
     Press <b>Tune in</b> to watch it live, or peek behind the scenes at the source.</p>
 
     <ol class="episodes">
 
       <li class="ep">
+        <a class="monitor" href="https://printstack.yllen.dev" tabindex="-1" aria-hidden="true">
+          <span class="screen"><img src="thumbs/printstack.jpg" alt="" width="320" height="220" loading="lazy"></span>
+          <span class="badge-new">new!</span>
+        </a>
+        <div class="ep-body">
+          <p class="ep-no">Ep. 11 &middot; 2026</p>
+          <h3>printstack</h3>
+          <p>Turns your Substack posts into a little printed issue: pick fonts, covers and layout, then print or save a PDF. Self-hosted in the homelab.</p>
+          <p class="tags">HTML &middot; JavaScript &middot; Docker</p>
+          <p class="ep-actions"><a class="tune" href="https://printstack.yllen.dev">Tune in &#9654;</a></p>
+        </div>
+      </li>
+
+      <li class="ep">
         <a class="monitor" href="https://apryser.netlify.app" tabindex="-1" aria-hidden="true">
           <span class="screen"><img src="thumbs/cvstudio.jpg" alt="" width="320" height="220" loading="lazy"></span>
-          <span class="badge-new">new!</span>
         </a>
         <div class="ep-body">
           <p class="ep-no">Ep. 10 &middot; 2026</p>
@@ -196,21 +210,126 @@
 
   <div class="stripes small" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 
+  <!-- ===================== HOMELAB ===================== -->
+  <section id="homelab" class="segment">
+    <p class="kicker">Behind the scenes</p>
+    <h2>A tour of the <em>homelab</em></h2>
+    <p class="lede">This very page is served from a laptop-turned-server in my home,
+    through a Cloudflare Tunnel. Here&rsquo;s what else is humming along on it.</p>
+
+    <div class="lab">
+      <div class="rack" aria-label="Main server">
+        <p class="rack-title">&#9632; Main server</p>
+        <dl class="specs">
+          <dt>Machine</dt><dd>Dell Latitude 7290</dd>
+          <dt>CPU</dt><dd>Intel Core i5-8350U, 8 threads</dd>
+          <dt>Memory</dt><dd>16 GB</dd>
+          <dt>OS</dt><dd>Ubuntu 26.04 LTS</dd>
+          <dt>Runs on</dt><dd>Docker + k3s</dd>
+        </dl>
+        <p class="leds" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></p>
+        <p class="rack-title">&#9632; Also on the tailnet</p>
+        <ul class="hearts">
+          <li>ThinkPads running Fedora &amp; Kubuntu</li>
+          <li>A RUBIK Pi and a ZimaBoard</li>
+          <li>A MacBook Air, phones &amp; an iPad</li>
+        </ul>
+      </div>
+
+      <div class="services">
+        <div class="svc">
+          <h3>&#127902; Media</h3>
+          <p><b>Jellyfin</b> streams the library; <b>Sonarr</b>, <b>Radarr</b>, <b>Prowlarr</b>, <b>Bazarr</b>, <b>Seerr</b> and <b>TorBox</b> keep it organised, subtitled and requestable.</p>
+        </div>
+        <div class="svc">
+          <h3>&#9881; Automation &amp; apps</h3>
+          <p><b>n8n</b> for workflows, <b>Firefly III</b> for personal finances, plus my own <b>printstack</b> and this site.</p>
+        </div>
+        <div class="svc">
+          <h3>&#9742; Home phone</h3>
+          <p>An <b>Asterisk</b> PBX with a little web UI, so <b>Linphone</b> softphones around the house can call each other.</p>
+        </div>
+        <div class="svc">
+          <h3>&#128737; Network</h3>
+          <p><b>Pi-hole</b> blocks ads for the whole house, <b>Tailscale</b> ties every device together, and a <b>Cloudflare Tunnel</b> publishes sites without opening ports.</p>
+        </div>
+        <div class="svc">
+          <h3>&#128200; Keeping watch</h3>
+          <p><b>Portainer</b> to manage containers, <b>Prometheus node-exporter</b> and <b>Promtail</b> shipping metrics and logs to <b>Grafana</b>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WORKBENCH ===================== -->
+  <section id="workbench" class="segment">
+    <p class="kicker">On the workbench</p>
+    <h2>Tools of the <em>trade</em></h2>
+    <p class="lede">The kit that lets me open things up, fix them and put them back together. Photos coming soon!</p>
+
+    <ul class="polaroids">
+      <li class="polaroid">
+        <div class="photo" role="img" aria-label="Photo coming soon"><span>&#128248;<br>photo coming soon</span></div>
+        <p class="caption">My iFixit toolkit</p>
+      </li>
+      <li class="polaroid">
+        <div class="photo" role="img" aria-label="Photo coming soon"><span>&#128248;<br>photo coming soon</span></div>
+        <p class="caption">The Latitude server</p>
+      </li>
+      <li class="polaroid">
+        <div class="photo" role="img" aria-label="Photo coming soon"><span>&#128248;<br>photo coming soon</span></div>
+        <p class="caption">Single-board computers</p>
+      </li>
+      <li class="polaroid">
+        <div class="photo" role="img" aria-label="Photo coming soon"><span>&#128248;<br>photo coming soon</span></div>
+        <p class="caption">Latest repair</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===================== BUILDS + LEARNING ===================== -->
+  <div class="two">
+    <section id="builds" class="card">
+      <h2 class="card-title">From the lab notebook</h2>
+      <p class="intro-small">Things I&rsquo;ve built for myself that live off-camera:</p>
+      <ul class="news">
+        <li><b>VoltAPI</b>: an open-source API that scrapes Spanish electricity tariffs for Home Assistant. <a href="https://github.com/yllenfer/voltapi">source</a></li>
+        <li><b>Hair Advisor</b>: a privacy-first hair-care helper running on a single-board computer, with optional photo tips from a local vision model.</li>
+        <li><b>Home phone system</b>: Asterisk + Linphone, so the house has its own extensions.</li>
+        <li><b>Recruiter bot</b>: a Telegram bot that walks candidates through submissions, with Gmail integration.</li>
+        <li><b>Agent platform</b>: self-hosted orchestration for multi-agent Telegram workflows.</li>
+      </ul>
+    </section>
+
+    <section id="learning" class="card">
+      <h2 class="card-title">Now learning</h2>
+      <ul class="progress">
+        <li><span>Kubernetes with k3s</span><i style="--p:55%"></i></li>
+        <li><span>Mechatronics</span><i style="--p:30%"></i></li>
+        <li><span>AI agent orchestration</span><i style="--p:60%"></i></li>
+        <li><span>Brain-computer interfaces</span><i style="--p:15%"></i></li>
+        <li><span>Quantum computing</span><i style="--p:10%"></i></li>
+      </ul>
+      <p class="tiny">Progress bars are vibes, not science.</p>
+    </section>
+  </div>
+
+  <div class="stripes small" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
   <!-- ===================== HOST / NEWSDESK / MAILBAG ===================== -->
   <div class="three">
 
     <section id="host" class="card">
       <h2 class="card-title">Your host</h2>
       <div class="host-card">
-        <div class="portrait" aria-hidden="true"><span>YF</span></div>
-        <p><b>Yllen Fernandez</b> is a LIMS engineer at QBench who builds self-hosted
-        infrastructure and open-source tools from a home lab of ThinkPads and Mac servers.</p>
+        <div class="portrait" aria-hidden="true"><span>EF</span></div>
+        <p>Hi, I&rsquo;m <b>Elena Fernandez</b>, a LIMS engineer at QBench. I run a homelab, repair my own gear, and explain what I learn along the way.</p>
       </div>
-      <p class="mini-h">Next week on the program</p>
+      <p class="mini-h">Inspired by</p>
       <ul class="hearts">
-        <li>Mechatronics</li>
-        <li>AI agent orchestration</li>
-        <li>Brain-computer interfaces</li>
+        <li><i>Veronica Explains</i>, for making Linux and homelabs fun</li>
+        <li><i>The Computer Chronicles</i>, for the vibes</li>
+        <li>Right-to-repair culture</li>
       </ul>
     </section>
 
@@ -244,7 +363,7 @@
 <footer class="credits">
   <p class="script">Stay tuned!</p>
   <p>This program was made possible by curiosity, coffee, and viewers like you.</p>
-  <p class="fine">&copy; 2026 Yllen Fernandez &middot; produced in Madrid &middot; <a href="#top">rewind &#9198;</a></p>
+  <p class="fine">&copy; 2026 Elena Fernandez &middot; produced in Madrid &middot; <a href="#top">rewind &#9198;</a></p>
 </footer>
 
 <script>

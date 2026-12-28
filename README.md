@@ -1,4 +1,4 @@
-# The Yllen Chronicles — personal home page
+# The Elena Chronicles — personal home page
 
 A mid-80s computer-TV-show themed portfolio (pastel edition) listing the projects
 you can launch in the browser. Live at https://computerchronicles.yllen.dev.
