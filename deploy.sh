@@ -10,7 +10,7 @@ cd "$(dirname "$0")"
 build=$(mktemp -d)
 chmod 755 "$build"   # mktemp makes it private; the web server must be able to read it
 trap 'rm -rf "$build"' EXIT
-cp -r index.html style.css desktop.js thumbs "$build/"
+cp -r index.html style.css desktop.js thumbs photos "$build/"
 css=$(sha1sum style.css | cut -c1-10)
 js=$(sha1sum desktop.js | cut -c1-10)
 sed -i "s|href=\"style.css\"|href=\"style.css?v=$css\"|; s|src=\"desktop.js\"|src=\"desktop.js?v=$js\"|" "$build/index.html"

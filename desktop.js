@@ -139,7 +139,7 @@
 
   // Escape closes the front window
   document.addEventListener('keydown', function (e) {
-    if (!enabled || e.key !== 'Escape') return;
+    if (!enabled || e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
     var f = document.querySelector('.window.front:not([hidden])'); if (f) f.hidden = true;
   });
 
@@ -149,4 +149,22 @@
 
   // deep links like #win-homelab open that window
   if (enabled && location.hash.indexOf('#win-') === 0) open(location.hash.slice(1));
+})();
+
+// photos open in a little viewer window instead of a new tab
+(function () {
+  var v = document.getElementById('viewer');
+  if (!v || typeof v.showModal !== 'function') return;
+  var img = v.querySelector('img'), title = document.getElementById('viewer-title');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-zoom]');
+    if (!a) return;
+    e.preventDefault();
+    var small = a.querySelector('img');
+    img.src = a.getAttribute('href'); img.alt = small ? small.alt : '';
+    title.textContent = a.getAttribute('href').split('/').pop();
+    v.showModal();
+  });
+  v.querySelector('.close').addEventListener('click', function () { v.close(); });
+  v.addEventListener('click', function (e) { if (e.target === v) v.close(); });
 })();
