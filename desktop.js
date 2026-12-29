@@ -22,9 +22,10 @@
   }
   function place(w) {
     var W = desk.clientWidth, H = desk.clientHeight;
-    var width = Math.min(+w.dataset.w || 480, W - 160);
+    var ic = document.querySelector('.icons'), keep = (ic ? ic.offsetWidth : 100) + 40;
+    var width = Math.min(+w.dataset.w || 480, W - keep - 20);
     var x = Math.round((+w.dataset.x || 0.1) * W);
-    x = Math.max(12, Math.min(x, W - width - 140));
+    x = Math.max(12, Math.min(x, W - width - keep));
     var y = Math.max(12, Math.min(+w.dataset.y || 40, H - 200));
     w.style.width = width + 'px'; w.style.left = x + 'px'; w.style.top = y + 'px';
     w.style.maxHeight = (H - y - 20) + 'px';
@@ -167,4 +168,18 @@
   });
   v.querySelector('.close').addEventListener('click', function () { v.close(); });
   v.addEventListener('click', function (e) { if (e.target === v) v.close(); });
+})();
+
+// scrapbook filters
+(function () {
+  var bar = document.querySelector('.filters');
+  if (!bar) return;
+  var items = document.querySelectorAll('.scrap li');
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    var f = b.dataset.filter;
+    bar.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    items.forEach(function (li) { li.hidden = !!f && li.dataset.tags.indexOf(f) < 0; });
+  });
 })();

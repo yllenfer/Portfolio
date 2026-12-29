@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elena Fernandez</title>
-<meta name="description" content="Elena Fernandez: LIMS engineer in Madrid who runs a homelab, repairs laptops and builds things for the web. Projects you can launch, the homelab, the workbench and more.">
+<meta name="description" content="Elena Fernandez: LIMS engineer in Madrid who runs a homelab, repairs laptops and builds things for the web. Projects you can launch, the homelab, a scrapbook of repairs, self-hosting and open-source tinkering, and more.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Silkscreen&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -22,6 +22,7 @@
   <nav aria-label="Sections">
     <a href="#win-projects" data-open="win-projects">Projects</a>
     <a href="#win-homelab" data-open="win-homelab">Homelab</a>
+    <a href="#win-scrapbook" data-open="win-scrapbook">Scrapbook</a>
     <a href="#win-bench" data-open="win-bench">Workbench</a>
     <a href="#win-hobbies" data-open="win-hobbies">Hobbies</a>
     <a href="#win-notes" data-open="win-notes">Notes</a>
@@ -41,6 +42,9 @@
     <li><a class="icon" href="#win-homelab" data-open="win-homelab">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="3" width="20" height="26" fill="#f6f0e2" stroke="#111" stroke-width="2"/><rect x="9" y="7" width="14" height="4" fill="#29362B"/><rect x="9" y="14" width="14" height="4" fill="#29362B"/><rect x="9" y="21" width="14" height="4" fill="#29362B"/><rect x="20" y="8" width="2" height="2" fill="#9be02a"/><rect x="20" y="15" width="2" height="2" fill="#f6d55c"/><rect x="20" y="22" width="2" height="2" fill="#9be02a"/></svg>
       <span>Homelab</span></a></li>
+    <li><a class="icon" href="#win-scrapbook" data-open="win-scrapbook">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="23" fill="#f6f0e2" stroke="#111" stroke-width="2"/><rect x="8" y="9" width="16" height="12" fill="#29362B"/><path d="M8 21l5-6 4 4 3-3 4 5z" fill="#9be02a"/><circle cx="20" cy="12.5" r="1.6" fill="#f6d55c"/><rect x="12" y="2" width="8" height="5" fill="#f6d55c" stroke="#111" stroke-width="1.5" transform="rotate(-6 16 4.5)"/></svg>
+      <span>Scrapbook</span></a></li>
     <li><a class="icon" href="#win-bench" data-open="win-bench">
       <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="12" width="26" height="15" fill="#fdf1a8" stroke="#111" stroke-width="2"/><path d="M11 12V8h10v4" fill="none" stroke="#111" stroke-width="2"/><rect x="3" y="17" width="26" height="3" fill="#f6d55c" stroke="#111" stroke-width="2"/></svg>
       <span>Workbench</span></a></li>
@@ -67,7 +71,7 @@
       <p>I'm a LIMS engineer in Madrid. Off the clock I run a little fleet of home servers,
       open up laptops with a spudger, chat over a LoRa mesh, and build small things for the web.</p>
       <p>Click an icon to poke around, or use the menu up top. Drag a window by its title, resize it from the corner, or double-click the title to make it big.
-      A good place to start is <a href="#win-projects" data-open="win-projects">Projects</a>.</p>
+      A good place to start is <a href="#win-projects" data-open="win-projects">Projects</a>, or flip through the <a href="#win-scrapbook" data-open="win-scrapbook">Scrapbook</a>.</p>
       <p class="prompt"><span>elena@home:~$</span> uptime<br>
       <span class="out">up since 2020, 11 projects, 0 regrets</span><span class="caret" aria-hidden="true"></span></p>
     </div>
@@ -207,6 +211,38 @@
         <p><b>Where the music comes from:</b> CDs I own, ripped at my desk with an external
         drive, then tagged and served from the music server. Old-school, and it's all mine.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="window wide" id="win-scrapbook" aria-labelledby="t-scrapbook" data-x="0.12" data-y="60" data-w="720">
+    <div class="titlebar"><button class="close" aria-label="Close window" type="button"></button><h2 id="t-scrapbook">Scrapbook</h2><span class="count">21 photos</span></div>
+    <div class="body">
+      <p class="hint">A running log of the things I fix, own outright, open up and tinker with.
+      Pick a filter to see how deep each rabbit hole goes. Click a photo to see it big.</p>
+      <div class="filters" role="group" aria-label="Filter photos"><button type="button" aria-pressed="true" data-filter="">All <b>21</b></button><button type="button" aria-pressed="false" data-filter="r" class="f-r">Right to repair <b>6</b></button><button type="button" aria-pressed="false" data-filter="s" class="f-s">Digital sovereignty <b>7</b></button><button type="button" aria-pressed="false" data-filter="o" class="f-o">Open source <b>7</b></button><button type="button" aria-pressed="false" data-filter="t" class="f-t">Tinkering <b>8</b></button></div>
+      <ul class="polaroids scrap">
+        <li data-tags="r"><a class="photo" href="photos/phone-teardown.jpg" data-zoom><img src="photos/sm/phone-teardown.jpg" alt="A phone mid-teardown on a desk next to an iFixit kit and parts trays" loading="lazy"></a><p>Taking my phone apart on the mat</p><div class="ptags"><span class="ptag ptag-r">repair</span></div></li>
+        <li data-tags="r"><a class="photo" href="photos/phone-battery.jpg" data-zoom><img src="photos/sm/phone-battery.jpg" alt="Phone parts and a battery laid out on a labelled screw map" loading="lazy"></a><p>Battery swap, every screw mapped out</p><div class="ptags"><span class="ptag ptag-r">repair</span></div></li>
+        <li data-tags="r"><a class="photo" href="photos/phone-repair.jpg" data-zoom><img src="photos/sm/phone-repair.jpg" alt="A phone with its back off showing the board and battery" loading="lazy"></a><p>Board out, one ribbon cable at a time</p><div class="ptags"><span class="ptag ptag-r">repair</span></div></li>
+        <li data-tags="r"><a class="photo" href="photos/fairbuds-box.jpg" data-zoom><img src="photos/sm/fairbuds-box.jpg" alt="A boxed pair of Fairphone Fairbuds" loading="lazy"></a><p>Earbuds with batteries I can replace</p><div class="ptags"><span class="ptag ptag-r">repair</span></div></li>
+        <li data-tags="r"><a class="photo" href="photos/fairbuds-case.jpg" data-zoom><img src="photos/sm/fairbuds-case.jpg" alt="Holding the opened Fairbuds box with the charging case inside" loading="lazy"></a><p>Unboxed, and built to be repaired</p><div class="ptags"><span class="ptag ptag-r">repair</span></div></li>
+        <li data-tags="rs"><a class="photo" href="photos/kindle.jpg" data-zoom><img src="photos/sm/kindle.jpg" alt="A Kindle e-reader showing a custom screen" loading="lazy"></a><p>Jailbroken Kindle: my books, my device</p><div class="ptags"><span class="ptag ptag-r">repair</span><span class="ptag ptag-s">sovereignty</span></div></li>
+        <li data-tags="so"><a class="photo" href="photos/grapheneos.jpg" data-zoom><img src="photos/sm/grapheneos.jpg" alt="A Pixel phone home screen running GrapheneOS" loading="lazy"></a><p>GrapheneOS on my Pixel 6, apps from F-Droid</p><div class="ptags"><span class="ptag ptag-s">sovereignty</span><span class="ptag ptag-o">open source</span></div></li>
+        <li data-tags="so"><a class="photo" href="photos/ha-voice.jpg" data-zoom><img src="photos/sm/ha-voice.jpg" alt="A Home Assistant Voice speaker on a bedside table" loading="lazy"></a><p>A voice assistant that talks to my server, not the cloud</p><div class="ptags"><span class="ptag ptag-s">sovereignty</span><span class="ptag ptag-o">open source</span></div></li>
+        <li data-tags="s"><a class="photo" href="photos/cd-shelf.jpg" data-zoom><img src="photos/sm/cd-shelf.jpg" alt="A tall wooden shelf full of CDs" loading="lazy"></a><p>The shelf of CDs I rip from</p><div class="ptags"><span class="ptag ptag-s">sovereignty</span></div></li>
+        <li data-tags="s"><a class="photo" href="photos/cd-ripping.jpg" data-zoom><img src="photos/sm/cd-ripping.jpg" alt="A CD and an external disc drive plugged into my laptop" loading="lazy"></a><p>Ripping a CD I own</p><div class="ptags"><span class="ptag ptag-s">sovereignty</span></div></li>
+        <li data-tags="s"><a class="photo" href="photos/cd-album.jpg" data-zoom><img src="photos/sm/cd-album.jpg" alt="Holding a CD booklet in front of a laptop showing ripped FLAC files" loading="lazy"></a><p>Liner notes in hand, FLACs on my own server</p><div class="ptags"><span class="ptag ptag-s">sovereignty</span></div></li>
+        <li data-tags="s"><a class="photo" href="photos/cd-found.jpg" data-zoom><img src="photos/sm/cd-found.jpg" alt="Holding an Ella Fitzgerald and Louis Armstrong CD" loading="lazy"></a><p>New find: Ella &amp; Louis on CD</p><div class="ptags"><span class="ptag ptag-s">sovereignty</span></div></li>
+        <li data-tags="o"><a class="photo" href="photos/pebble.jpg" data-zoom><img src="photos/sm/pebble.jpg" alt="A Pebble smartwatch on my wrist above a laptop keyboard" loading="lazy"></a><p>A Pebble on my wrist: its OS is open source now</p><div class="ptags"><span class="ptag ptag-o">open source</span></div></li>
+        <li data-tags="ot"><a class="photo" href="photos/wio-assembly.jpg" data-zoom><img src="photos/sm/wio-assembly.jpg" alt="The parts of a Wio Tracker L1 laid out with iFixit tools" loading="lazy"></a><p>Building my Meshtastic node</p><div class="ptags"><span class="ptag ptag-o">open source</span><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="ot"><a class="photo" href="photos/arduino-start.jpg" data-zoom><img src="photos/sm/arduino-start.jpg" alt="An Arduino board wired to a breadboard sitting on a laptop" loading="lazy"></a><p>First Arduino circuit, on the laptop lid</p><div class="ptags"><span class="ptag ptag-o">open source</span><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="ot"><a class="photo" href="photos/arduino-leds.jpg" data-zoom><img src="photos/sm/arduino-leds.jpg" alt="A breadboard with four coloured LEDs wired to an Arduino" loading="lazy"></a><p>A row of blinking LEDs</p><div class="ptags"><span class="ptag ptag-o">open source</span><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="ot"><a class="photo" href="photos/arduino-lesson.jpg" data-zoom><img src="photos/sm/arduino-lesson.jpg" alt="An Arduino and breadboard in front of a laptop playing an electronics lesson" loading="lazy"></a><p>Following an Arduino lesson after work</p><div class="ptags"><span class="ptag ptag-o">open source</span><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="t"><a class="photo" href="photos/rubik-pi.jpg" data-zoom><img src="photos/sm/rubik-pi.jpg" alt="A Rubik Pi single-board computer next to its box" loading="lazy"></a><p>Unboxing a Rubik Pi board</p><div class="ptags"><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="t"><a class="photo" href="photos/cable-crimp.jpg" data-zoom><img src="photos/sm/cable-crimp.jpg" alt="Holding a freshly crimped Ethernet connector" loading="lazy"></a><p>Crimping my own Ethernet cable</p><div class="ptags"><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="t"><a class="photo" href="photos/maker-mag.jpg" data-zoom><img src="photos/sm/maker-mag.jpg" alt="A maker magazine open on a 3D-printing article" loading="lazy"></a><p>Reading up on 3D-printed bag clips</p><div class="ptags"><span class="ptag ptag-t">tinkering</span></div></li>
+        <li data-tags="t"><a class="photo" href="photos/tech-books.jpg" data-zoom><img src="photos/sm/tech-books.jpg" alt="Holding the book The Thinking Machine by Stephen Witt" loading="lazy"></a><p>Currently reading: The Thinking Machine</p><div class="ptags"><span class="ptag ptag-t">tinkering</span></div></li>
+      </ul>
     </div>
   </section>
 
